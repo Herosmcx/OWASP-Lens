@@ -1,0 +1,1 @@
+# 🔍 OWASP Lens > **Automated Web Security Auditing & Vulnerability Reconnaissance Tool** > **เครื่องมือตรวจสอบความปลอดภัยเว็บไซต์และวิเคราะห์โครงสร้างช่องโหว่อัตโนมัติตามมาตรฐาน OWASP** 🌐 **Live Demo / ทดลองใช้งานจริง:** [https://owasp-lens.onrender.com]
